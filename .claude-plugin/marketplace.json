@@ -1,0 +1,21 @@
+{
+  "name": "example-of-marketplace",
+  "description": "A minimal Claude Code plugin marketplace shipping a git changelog generator command.",
+  "owner": {
+    "name": "mrKindly",
+    "url": "https://github.com/mrKindly"
+  },
+  "plugins": [
+    {
+      "name": "changelog-generator",
+      "description": "Summarizes git commits since the last tag (or a given ref) into a CHANGELOG.md-style entry.",
+      "author": {
+        "name": "mrKindly",
+        "url": "https://github.com/mrKindly"
+      },
+      "category": "development",
+      "source": "./plugins/changelog-generator",
+      "homepage": "https://github.com/mrKindly/example-of-marketplace/tree/main/plugins/changelog-generator"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "changelog-generator",
+  "version": "1.0.0",
+  "description": "Summarizes git commits since the last tag (or a given ref) into a CHANGELOG.md-style entry.",
+  "author": {
+    "name": "mrKindly",
+    "url": "https://github.com/mrKindly"
+  },
+  "license": "MIT",
+  "keywords": ["changelog", "git", "release-notes", "automation"]
+}
